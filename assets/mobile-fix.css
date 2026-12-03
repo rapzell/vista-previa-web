@@ -430,3 +430,7 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 .pm-swatch{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(31,42,40,.28);cursor:pointer;padding:0;transition:transform .18s ease,box-shadow .18s ease}
 .pm-swatch:hover{transform:scale(1.18)}
 .pm-swatch.is-active{box-shadow:0 0 0 2px #fff,0 0 0 4px #8a5f1a}
+
+/* Icono de materiales (capas) en swatches */
+.pm-swatch-icon{display:inline-flex;align-items:center;justify-content:center;color:#1f2a28}
+.pm-swatch-icon svg{display:block}
