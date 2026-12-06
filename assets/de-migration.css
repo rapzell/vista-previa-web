@@ -1,0 +1,34 @@
+/* Piramicasa DE migration - identidad del rediseno */
+:root{--pm-cream:#f7f3ea;--pm-cream2:#fdfbf6;--pm-ink:#2e3226;--pm-olive:#4a5230;--pm-gold:#b98a2f;--pm-line:#e4dcc8}
+.de-mig body,body.de-mig{margin:0}
+body.de-mig{background:var(--pm-cream2);color:var(--pm-ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.7;font-size:17px}
+.de-mig-header{position:sticky;top:0;z-index:50;background:rgba(253,251,246,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--pm-line)}
+.de-mig-header-in{max-width:1180px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.de-mig-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--pm-olive);font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:600}
+.de-mig-logo img{height:38px;width:auto}
+.de-mig-nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto;align-items:center}
+.de-mig-nav a{color:var(--pm-ink);text-decoration:none;font-size:14.5px;font-weight:500;letter-spacing:.01em}
+.de-mig-nav a:hover{color:var(--pm-gold)}
+.de-mig-lang{position:relative}
+.de-mig-lang select{appearance:none;border:1px solid var(--pm-line);background:#fff;border-radius:999px;padding:6px 30px 6px 14px;font-size:13.5px;color:var(--pm-olive);cursor:pointer;font-family:inherit}
+.de-mig-lang::after{content:"";position:absolute;right:12px;top:50%;width:7px;height:7px;border-right:1.6px solid var(--pm-olive);border-bottom:1.6px solid var(--pm-olive);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.de-mig-main{max-width:860px;margin:0 auto;padding:44px 22px 70px}
+.de-mig-main h1,.de-mig-main h2,.de-mig-main h3,.de-mig-main h4{font-family:Fraunces,Georgia,serif;color:var(--pm-olive);line-height:1.25;font-weight:600;margin:1.6em 0 .6em}
+.de-mig-main h1{font-size:34px;margin-top:.2em}
+.de-mig-main h2{font-size:27px}
+.de-mig-main h3{font-size:22px}
+.de-mig-main h4{font-size:18px}
+.de-mig-main p{margin:.9em 0}
+.de-mig-main img{max-width:100%;height:auto;border-radius:10px}
+.de-mig-main a{color:var(--pm-gold);text-decoration:underline;text-underline-offset:2px}
+.de-mig-main table{width:100%;border-collapse:collapse;margin:1.2em 0;font-size:15.5px;display:block;overflow-x:auto}
+.de-mig-main td,.de-mig-main th{padding:8px 12px;border:1px solid var(--pm-line);vertical-align:top}
+.de-mig-main ul,.de-mig-main ol{padding-left:1.4em}
+.de-mig-main blockquote{border-left:3px solid var(--pm-gold);margin:1.2em 0;padding:.4em 0 .4em 1.1em;color:#5a5f4a;font-style:italic}
+.de-mig-main iframe{max-width:100%}
+.de-mig-main hr{border:none;border-top:1px solid var(--pm-line);margin:2em 0}
+.de-mig-footer{background:var(--pm-olive);color:#e8e6da;padding:38px 22px;margin-top:30px}
+.de-mig-footer-in{max-width:1180px;margin:0 auto;display:flex;gap:30px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:14px}
+.de-mig-footer a{color:#f3e9c8;text-decoration:none}
+.de-mig-footer a:hover{text-decoration:underline}
+@media(max-width:640px){.de-mig-main{padding:30px 16px 50px;font-size:16px}.de-mig-main h1{font-size:27px}.de-mig-nav{display:none}.de-mig-header-in{gap:14px}}
