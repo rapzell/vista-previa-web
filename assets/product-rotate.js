@@ -3,6 +3,8 @@
    - Rota las imágenes de las tarjetas con círculos de color cada 4,2 s.
    - Transición suave por fundido cruzado.
    - Si el usuario pulsa un círculo, la rotación se detiene en esa tarjeta.
+   - Sin saltos: la capa de fundido replica el object-fit de la imagen base
+     y solo se retira cuando la nueva imagen está decodificada y pintada.
    ========================================================================== */
 (function () {
   'use strict';
@@ -12,10 +14,11 @@
     if (!src) return;
     if (img.getAttribute('src') === src || img.dataset.pending === src) return;
     img.dataset.pending = src;
+    var fit = img.style.objectFit || 'cover';
     var layer = new Image();
     layer.src = src;
     layer.alt = alt || img.alt || '';
-    layer.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease;pointer-events:none';
+    layer.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:' + fit + ';opacity:0;transition:opacity 1s ease;pointer-events:none';
     layer.onload = function () {
       requestAnimationFrame(function () { layer.style.opacity = '1'; });
     };
@@ -27,7 +30,32 @@
       img.src = src;
       if (alt) img.alt = alt;
       img.dataset.pending = '';
-      setTimeout(function () { if (layer.parentNode) layer.parentNode.removeChild(layer); }, 160);
+      /* retira la capa solo cuando la imagen base ya esta decodificada,
+         para que el relevo sea visualmente perfecto */
+      var removed = false;
+      function drop() {
+        if (removed) return;
+        removed = true;
+        if (layer.parentNode) layer.parentNode.removeChild(layer);
+      }
+      function whenReady() {
+        if (img.complete && img.naturalWidth > 0) {
+          requestAnimationFrame(function () { requestAnimationFrame(drop); });
+        } else {
+          setTimeout(drop, 120);
+        }
+      }
+      if (img.decode) {
+        try {
+          img.decode().then(function () {
+            requestAnimationFrame(function () { requestAnimationFrame(drop); });
+          }).catch(function () { setTimeout(drop, 120); });
+        } catch (e) { whenReady(); }
+      } else {
+        whenReady();
+      }
+      /* red de seguridad: nunca dejar la capa mas de 1,2 s */
+      setTimeout(drop, 1200);
     }
     layer.addEventListener('transitionend', finish, { once: true });
     setTimeout(finish, 1900);
