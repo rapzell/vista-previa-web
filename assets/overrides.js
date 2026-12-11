@@ -157,7 +157,10 @@ function watch(id,path){
   if(cur){cur.stop=true;cur=null}
   var w={stop:false};cur=w;
   var stable=0,n=0,urlDone=false,tabDone=false;
-  function cancel(){w.stop=true}
+  w.selfAt=0;
+  var onScroll=function(){if(Date.now()-(w.selfAt||0)>750)cancel()};
+  function cancel(){w.stop=true;window.removeEventListener("scroll",onScroll)}
+  window.addEventListener("scroll",onScroll,{passive:true});
   window.addEventListener("wheel",cancel,{once:true,passive:true});
   window.addEventListener("touchmove",cancel,{once:true,passive:true});
   window.addEventListener("pointerdown",cancel,{once:true,passive:true});
@@ -187,8 +190,9 @@ function watch(id,path){
     var d=anchor.getBoundingClientRect().top-ty-offY();
     if(Math.abs(d)>24){
       stable=0;
+      w.selfAt=Date.now();
       try{window.scrollTo({top:anchor.getBoundingClientRect().top-ty+window.scrollY-offY(),behavior:"smooth"})}
-      catch(e){el.scrollIntoView()}
+      catch(e){el.scrollIntoView();w.selfAt=Date.now()}
     }
     else if(++stable>=4&&n>=20){clearInterval(t);if(cur===w)cur=null}
   },300);
