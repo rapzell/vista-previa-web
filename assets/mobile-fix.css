@@ -432,3 +432,18 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 /* Icono de materiales (capas) en swatches */
 .pm-swatch-icon{display:inline-flex;align-items:center;justify-content:center;color:#1f2a28}
 .pm-swatch-icon svg{display:block}
+
+/* ===== Barra movil transparente sobre hero (como PC) + opaca al scroll ===== */
+.pm-mobile-bar{background:transparent;border-bottom:1px solid transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background .3s ease,border-color .3s ease,box-shadow .3s ease}
+.pm-mobile-brand{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.pm-mobile-brand .pm-mobile-logo{display:flex;align-items:center;gap:8px;color:#F6F1E7;text-shadow:0 1px 8px rgba(31,42,40,.8),0 1px 3px rgba(31,42,40,.55)}
+.pm-mobile-brand .pm-mobile-logo span{color:#E7C979}
+.pm-mobile-seal{width:30px;height:30px;object-fit:contain;flex-shrink:0;filter:drop-shadow(0 1px 4px rgba(31,42,40,.55))}
+.pm-mobile-brand .pm-mobile-tagline{color:rgba(246,241,231,.88);text-shadow:0 1px 6px rgba(31,42,40,.75)}
+.pm-mobile-bar .pm-mobile-btn span{background:#F6F1E7;box-shadow:0 1px 4px rgba(31,42,40,.65)}
+.pm-mobile-bar.pm-scrolled{background:rgba(246,241,231,.97);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid #d9cfb8;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.pm-mobile-bar.pm-scrolled .pm-mobile-logo{color:#1F2A28;text-shadow:none}
+.pm-mobile-bar.pm-scrolled .pm-mobile-logo span{color:#8A5F1A}
+.pm-mobile-bar.pm-scrolled .pm-mobile-tagline{color:#4A5754;text-shadow:none}
+.pm-mobile-bar.pm-scrolled .pm-mobile-btn span{background:#1F2A28;box-shadow:none}
+.pm-mobile-bar.pm-scrolled .pm-mobile-seal{filter:none}
