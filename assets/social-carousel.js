@@ -41,7 +41,7 @@
       b.appendChild(el("span", "pm-social-src", "YouTube"));
       b.addEventListener("click", function () {
         var f = document.createElement("iframe");
-        f.src = "https://www.youtube.com/embed/" + v.id + "?autoplay=1&rel=0";
+        f.src = "https://www.youtube-nocookie.com/embed/" + v.id + "?autoplay=1&rel=0";
         f.title = v.title;
         f.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture");
         f.setAttribute("allowfullscreen", "");
