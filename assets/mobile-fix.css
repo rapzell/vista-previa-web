@@ -41,8 +41,6 @@
 @media (max-width:768px){
 .pm-mobile-bar{display:flex}
 .pm-header{display:none!important}
-/* Add top padding so content isn't hidden behind fixed bar */
-body{padding-top:56px!important}
 /* Responsive grids */
 .pm-section,.pm-section-full{padding:48px 16px}
 .pm-hero{padding:80px 16px 60px}
@@ -74,7 +72,6 @@ body{padding-top:56px!important}
 .pm-mobile-btn{width:36px;height:36px}
 .pm-mobile-btn span{width:20px}
 .pm-mobile-drawer{width:260px}
-body{padding-top:50px!important}
 .pm-section,.pm-section-full{padding:36px 12px}
 .pm-hero{padding:70px 12px 50px}
 .pm-stats{grid-template-columns:1fr}
