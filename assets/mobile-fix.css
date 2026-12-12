@@ -433,7 +433,7 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 /* ===== Barra movil transparente sobre hero (como PC) + opaca al scroll ===== */
 .pm-mobile-bar{background:transparent;border-bottom:1px solid transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background .3s ease,border-color .3s ease,box-shadow .3s ease}
 .pm-mobile-brand{display:flex;flex-direction:column;justify-content:center;min-width:0}
-.pm-mobile-brand .pm-mobile-logo{display:flex;align-items:center;gap:8px;color:#F6F1E7;text-shadow:0 1px 8px rgba(31,42,40,.8),0 1px 3px rgba(31,42,40,.55)}
+.pm-mobile-brand .pm-mobile-logo{display:flex;align-items:center;color:#F6F1E7;text-shadow:0 1px 8px rgba(31,42,40,.8),0 1px 3px rgba(31,42,40,.55)}
 .pm-mobile-brand .pm-mobile-logo span{color:#E7C979}
 .pm-mobile-seal{width:30px;height:30px;object-fit:contain;flex-shrink:0;filter:drop-shadow(0 1px 4px rgba(31,42,40,.55))}
 .pm-mobile-brand .pm-mobile-tagline{color:rgba(246,241,231,.88);text-shadow:0 1px 6px rgba(31,42,40,.75)}
@@ -448,3 +448,4 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 /* Unificacion profesional: botones primarios con el degradado dorado-crema de referencia */
 .pm-btn-primary{background:linear-gradient(135deg,#8A5F1A,#e7dcc6)!important;color:#1F2A28!important;border:1px solid #e7dcc6!important;box-shadow:0 8px 20px rgba(138,95,26,.25)}
 .pm-btn-primary:hover{transform:translateY(-2px);filter:brightness(1.03);color:#1F2A28!important}
+.pm-mobile-logo .pm-mobile-seal{margin-right:8px}
