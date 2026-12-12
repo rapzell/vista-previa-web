@@ -451,7 +451,5 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 .pm-mobile-logo .pm-mobile-seal{margin-right:8px}
 
 /* pestanas del catalogo: visibles completas, sin scroll horizontal */
-.pm-tabs{flex-wrap:wrap !important;overflow-x:visible !important;border-bottom:none !important;row-gap:6px}
-.pm-tab{white-space:normal !important;text-align:center;border:1px solid var(--pm-border) !important;border-bottom-width:3px !important;border-radius:10px 10px 0 0;margin-bottom:0 !important;flex:1 1 auto;min-width:120px;padding:10px 12px !important}
-.pm-tab.pm-tab-active{background:rgba(138,95,26,.06)}
-@media(max-width:640px){.pm-tab{min-width:calc(50% - 4px);font-size:.82rem !important}}
+.pm-tabs{flex-wrap:wrap !important;overflow-x:visible !important}
+.pm-tab{white-space:nowrap !important;flex:0 1 auto}
