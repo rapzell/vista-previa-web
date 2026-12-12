@@ -444,3 +444,7 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 .pm-mobile-bar.pm-scrolled .pm-mobile-tagline{color:#4A5754;text-shadow:none}
 .pm-mobile-bar.pm-scrolled .pm-mobile-btn span{background:#1F2A28;box-shadow:none}
 .pm-mobile-bar.pm-scrolled .pm-mobile-seal{filter:none}
+
+/* Unificacion profesional: botones primarios con el degradado dorado-crema de referencia */
+.pm-btn-primary{background:linear-gradient(135deg,#8A5F1A,#e7dcc6)!important;color:#1F2A28!important;border:1px solid #e7dcc6!important;box-shadow:0 8px 20px rgba(138,95,26,.25)}
+.pm-btn-primary:hover{transform:translateY(-2px);filter:brightness(1.03);color:#1F2A28!important}
