@@ -495,3 +495,7 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 @media(max-width:1024px){
 .pm-product-showcase{gap:14px !important}
 }
+
+@media(max-width:1024px){
+.pm-product-expanded{order:3}
+}
