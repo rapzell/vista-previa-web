@@ -479,3 +479,9 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 .pm-product-image{order:1;margin-bottom:24px}
 .pm-product-info>*:not(h3){order:2}
 }
+
+/* selector de color bajo la imagen en movil */
+@media(max-width:1024px){
+.pm-color-swatches{order:1}
+.pm-product-info>*:not(h3){order:2}
+}
