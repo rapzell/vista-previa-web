@@ -460,3 +460,8 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 .pm-tab{text-align:center !important;padding:10px 6px !important;font-size:.82rem !important;white-space:normal !important;margin-bottom:0 !important}
 .pm-tab:last-child{grid-column:1/-1}
 }
+
+/* imagen del producto primero en movil */
+@media(max-width:1024px){
+.pm-product-image{order:-1}
+}
