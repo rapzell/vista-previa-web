@@ -465,3 +465,8 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 @media(max-width:1024px){
 .pm-product-image{order:-1}
 }
+
+/* hero movil: proporcion correcta sin estirar */
+@media(max-width:768px){
+.pm-hero{background-size:auto 160% !important}
+}
