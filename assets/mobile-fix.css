@@ -485,3 +485,9 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 .pm-color-swatches{order:1}
 .pm-product-info>*:not(h3){order:2}
 }
+
+/* selector de color pegado a la imagen */
+@media(max-width:1024px){
+.pm-product-image{margin-bottom:10px !important}
+.pm-color-swatches{margin-top:0 !important}
+}
