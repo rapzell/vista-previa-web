@@ -499,3 +499,11 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 @media(max-width:1024px){
 .pm-product-expanded{order:3}
 }
+
+/* boton idioma sin recuadro cuando la barra esta fija */
+.pm-mobile-bar.pm-scrolled .pm-mbl-langsw button{background:transparent !important;border-color:transparent !important;box-shadow:none !important}
+/* sello del logo mas grande en movil y pc */
+.pm-brand-seal{width:58px !important;height:58px !important}
+.pm-brand-seal.pm-mobile-seal{width:44px !important;height:44px !important}
+@media(min-width:769px){.pm-logo{font-size:1.8rem !important}}
+@media(max-width:768px){.pm-mobile-logo{font-size:1.35rem !important}}
