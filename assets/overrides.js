@@ -281,7 +281,7 @@ function pmRaysInit(){
     var re=parseInt(h1.dataset.raysRetries||'0',10);
     if(!estable&&re<24){
       h1.dataset.raysRetries=String(re+1);
-      setTimeout(pmRaysInit,250);
+      setTimeout(pmRaysInit,120);
       return;
     }
     h1.dataset.raysDone='1';
@@ -394,11 +394,11 @@ function pmRaysInit(){
       +'  for(int i=0;i<96;i++){\n'
       +'    sc-=d;\n'
       +'    rays+=mask(clamp(sc,0.0,1.0))*dec;\n'
-      +'    dec*=0.945;\n'
+      +'    dec*=0.938;\n'
       +'  }\n'
       +'  rays/=96.0;\n'
       +'  vec3 col=vec3(1.0,0.957,0.839);\n'
-      +'  float L=rays*8.0*uRay;\n'
+      +'  float L=rays*4.6*uRay;\n'
       +'  L=min(L,1.0);\n'
       +'  o=vec4(col*L,L);\n'
       +'}';
@@ -421,7 +421,7 @@ function pmRaysInit(){
     gl.uniform4f(gl.getUniformLocation(prog,'uB'),bx0,bx1,1.0-by1,1.0-by0);
     gl.clearColor(0,0,0,0);
 
-    var DUR=4200,start=performance.now()+700;
+    var DUR=4200,start=performance.now();
     function ss(a,b,x){var t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t);}
     var fin=false;
     function loop(now){
