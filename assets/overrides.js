@@ -316,10 +316,14 @@ function pmRaysInit(){
     var tx=tc.getContext('2d');
     tx.scale(dpr,dpr);
     tx.fillStyle='#fff';
+    tx.shadowColor='rgba(255,255,255,0.9)';
+    tx.shadowBlur=4.5;
     var minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9;
     m.segs.forEach(function(s){
       tx.font=s.font;
       tx.textBaseline='alphabetic';
+      tx.fillText(s.text,s.x,s.y+s.h-s.fs*0.16);
+      tx.fillText(s.text,s.x,s.y+s.h-s.fs*0.16);
       tx.fillText(s.text,s.x,s.y+s.h-s.fs*0.16);
       minX=Math.min(minX,s.x);minY=Math.min(minY,s.y);
       maxX=Math.max(maxX,s.x+s.w);maxY=Math.max(maxY,s.y+s.h);
@@ -358,17 +362,17 @@ function pmRaysInit(){
       +'void main(){\n'
       +'  float asp=uRes.x/uRes.y;\n'
       +'  vec2 delta=uv-uC;\n'
-      +'  vec2 d=delta/64.0;\n'
+      +'  vec2 d=delta/96.0;\n'
       +'  vec2 sc=uv-d*ign(gl_FragCoord.xy);\n'
       +'  float dec=1.0,rays=0.0;\n'
-      +'  for(int i=0;i<64;i++){\n'
+      +'  for(int i=0;i<96;i++){\n'
       +'    sc-=d;\n'
       +'    rays+=mask(clamp(sc,0.0,1.0))*dec;\n'
       +'    dec*=0.945;\n'
       +'  }\n'
-      +'  rays/=64.0;\n'
+      +'  rays/=96.0;\n'
       +'  vec3 col=vec3(1.0,0.957,0.839);\n'
-      +'  float L=rays*9.0*uRay;\n'
+      +'  float L=rays*8.0*uRay;\n'
       +'  L=min(L,1.0);\n'
       +'  o=vec4(col*L,L);\n'
       +'}';
