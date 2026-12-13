@@ -398,7 +398,7 @@ function pmRaysInit(){
       +'  }\n'
       +'  rays/=96.0;\n'
       +'  vec3 col=vec3(1.0,0.957,0.839);\n'
-      +'  float L=rays*4.6*uRay;\n'
+      +'  float L=rays*3.1*uRay;\n'
       +'  L=min(L,1.0);\n'
       +'  o=vec4(col*L,L);\n'
       +'}';
@@ -421,7 +421,7 @@ function pmRaysInit(){
     gl.uniform4f(gl.getUniformLocation(prog,'uB'),bx0,bx1,1.0-by1,1.0-by0);
     gl.clearColor(0,0,0,0);
 
-    var DUR=4200,start=performance.now();
+    var DUR=2500,start=performance.now();
     function ss(a,b,x){var t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t);}
     var fin=false;
     function loop(now){
