@@ -522,7 +522,7 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
     rgba(255,244,208,.45) 52.5%,
     rgba(255,248,225,0) 56%);
   background-size:340% 340%;background-position:160% 160%;
-  filter:drop-shadow(0 0 9px rgba(255,240,195,.85)) drop-shadow(0 0 22px rgba(255,230,160,.4));
+  filter:drop-shadow(0 0 3px rgba(255,246,214,.9)) drop-shadow(0 0 8px rgba(255,236,180,.45));
   opacity:0;z-index:2}
 .pm-shine-overlay em{font-style:italic;color:transparent}
 .pm-shine-overlay.pm-shine-go{animation:pmShineSweep 2.4s cubic-bezier(.45,.05,.35,1) .8s 1 both}
