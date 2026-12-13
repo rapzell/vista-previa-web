@@ -275,6 +275,15 @@ function pmRaysInit(){
     var hero=document.querySelector('.pm-hero');
     var h1=hero&&hero.querySelector('h1');
     if(!h1||h1.dataset.raysDone)return;
+    /* no medir hasta que la animacion de entrada termine (transform estable) */
+    var tr=getComputedStyle(h1).transform;
+    var estable=(tr==='none'||tr==='matrix(1, 0, 0, 1, 0, 0)');
+    var re=parseInt(h1.dataset.raysRetries||'0',10);
+    if(!estable&&re<24){
+      h1.dataset.raysRetries=String(re+1);
+      setTimeout(pmRaysInit,250);
+      return;
+    }
     h1.dataset.raysDone='1';
     if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
     var cv=document.createElement('canvas');
