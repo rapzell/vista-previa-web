@@ -267,3 +267,26 @@ if(location.hash)setTimeout(checkHash,200);
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){setTimeout(kick,60)});
   if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener("loadingdone",kick);
 })();
+
+/* === pm-hero-shine v1: barrido de luz diagonal en el titular === */
+(function(){
+  function initShine(){
+    try{
+      var h1=document.querySelector('.pm-hero h1');
+      if(!h1||h1.querySelector('.pm-shine-overlay'))return;
+      var ov=document.createElement('span');
+      ov.className='pm-shine-overlay';
+      ov.setAttribute('aria-hidden','true');
+      ov.innerHTML=h1.innerHTML;
+      h1.appendChild(ov);
+      void ov.offsetWidth;
+      ov.classList.add('pm-shine-go');
+      ov.addEventListener('animationend',function(){
+        setTimeout(function(){if(ov.parentNode)ov.parentNode.removeChild(ov)},400);
+      });
+    }catch(e){}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(initShine,300)});
+  else setTimeout(initShine,300);
+  var tries=0;var iv=setInterval(function(){tries++;initShine();if(tries>6||document.querySelector('.pm-shine-overlay'))clearInterval(iv)},900);
+})();
