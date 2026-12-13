@@ -507,3 +507,6 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 .pm-brand-seal.pm-mobile-seal{width:44px !important;height:44px !important}
 @media(min-width:769px){.pm-logo{font-size:1.8rem !important}}
 @media(max-width:768px){.pm-mobile-logo{font-size:1.35rem !important}}
+
+.pm-mobile-bar.pm-scrolled .pm-mbl-langsw button{color:#1F2A28 !important;text-shadow:none !important}
+.pm-mobile-bar.pm-scrolled .pm-mbl-langsw button span{color:#1F2A28 !important}
