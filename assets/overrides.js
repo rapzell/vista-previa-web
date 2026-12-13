@@ -323,7 +323,7 @@ function pmRaysInit(){
           var r=rng.getBoundingClientRect();
           if(r.width<0.5)continue;
           segs.push({x:r.left-heroR.left,y:r.top-heroR.top,w:r.width,h:r.height,
-            ch:ch,font:font,bl:blOff});
+            ch:ch,font:font,bl:blOff,fs:fs});
         }
       }
       return{segs:segs,heroR:heroR};
@@ -347,7 +347,7 @@ function pmRaysInit(){
     m.segs.forEach(function(s){
       tx.font=s.font;
       tx.textBaseline='alphabetic';
-      var by=s.y+s.bl;
+      var by=s.y+s.bl+s.fs*0.09;
       tx.fillText(s.ch,s.x,by);
       tx.fillText(s.ch,s.x,by);
       tx.fillText(s.ch,s.x,by);
