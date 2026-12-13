@@ -474,7 +474,7 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 /* imagen bajo el titulo y sobre los datos en movil */
 @media(max-width:1024px){
 .pm-product-showcase{display:flex !important;flex-direction:column}
-.pm-product-showcase>.pm-product-info,.pm-product-showcase>div:not(.pm-product-info){display:contents}
+.pm-product-showcase>.pm-product-info,.pm-product-showcase>div:not(.pm-product-info):not(.pm-product-expanded){display:contents}
 .pm-product-info>h3{order:0}
 .pm-product-image{order:1;margin-bottom:24px}
 .pm-product-info>*:not(h3){order:2}
