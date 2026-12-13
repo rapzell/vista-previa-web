@@ -289,16 +289,32 @@ function pmRaysInit(){
       var n;
       while(n=walker.nextNode()){
         if(!n.textContent.trim())continue;
-        var rng=document.createRange();rng.selectNode(n);
-        var rects=rng.getClientRects();
         var st=getComputedStyle(n.parentElement);
-        for(var i=0;i<rects.length;i++){
-          var r=rects[i];
-          if(r.width<1)continue;
+        var font=st.fontStyle+' '+st.fontWeight+' '+st.fontSize+' '+st.fontFamily;
+        var fs=parseFloat(st.fontSize);
+        /* sonda inline-block: su borde inferior queda exactamente en la linea base */
+        var blOff=fs*0.8;
+        try{
+          var probe=document.createElement('span');
+          probe.style.cssText='display:inline-block;width:0;height:0';
+          var rs=document.createRange();rs.selectNode(n);
+          rs.insertNode(probe);
+          var pr=probe.getBoundingClientRect();
+          var r0=document.createRange();r0.selectNode(n);
+          var rr0=r0.getClientRects()[0];
+          if(rr0)blOff=pr.bottom-rr0.top;
+          if(probe.parentNode)probe.parentNode.removeChild(probe);
+          if(n.parentNode)n.parentNode.normalize();
+        }catch(e){}
+        for(var i=0;i<n.textContent.length;i++){
+          var ch=n.textContent[i];
+          if(!ch.trim())continue;
+          var rng=document.createRange();
+          try{rng.setStart(n,i);rng.setEnd(n,i+1);}catch(e){continue}
+          var r=rng.getBoundingClientRect();
+          if(r.width<0.5)continue;
           segs.push({x:r.left-heroR.left,y:r.top-heroR.top,w:r.width,h:r.height,
-            text:n.textContent,
-            font:st.fontStyle+' '+st.fontWeight+' '+st.fontSize+' '+st.fontFamily,
-            fs:parseFloat(st.fontSize)});
+            ch:ch,font:font,bl:blOff});
         }
       }
       return{segs:segs,heroR:heroR};
@@ -322,9 +338,10 @@ function pmRaysInit(){
     m.segs.forEach(function(s){
       tx.font=s.font;
       tx.textBaseline='alphabetic';
-      tx.fillText(s.text,s.x,s.y+s.h-s.fs*0.16);
-      tx.fillText(s.text,s.x,s.y+s.h-s.fs*0.16);
-      tx.fillText(s.text,s.x,s.y+s.h-s.fs*0.16);
+      var by=s.y+s.bl;
+      tx.fillText(s.ch,s.x,by);
+      tx.fillText(s.ch,s.x,by);
+      tx.fillText(s.ch,s.x,by);
       minX=Math.min(minX,s.x);minY=Math.min(minY,s.y);
       maxX=Math.max(maxX,s.x+s.w);maxY=Math.max(maxY,s.y+s.h);
     });
