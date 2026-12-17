@@ -541,3 +541,13 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 
 /* bolas siempre circulares, tambien activas */
 .pm-swatch,.pm-swatch.is-active,.pm-swatch:focus{border-radius:50% !important}
+
+/* === presentacion director: layout profesional ejecutivo === */
+.pm-portrait-img{border-radius:12px;box-shadow:0 12px 38px rgba(60,45,20,.20);border:1px solid rgba(178,148,88,.40);display:block;width:100%;height:auto}
+.pm-portrait-fig figcaption{font-size:12.5px;letter-spacing:.5px;color:#8a7a5c;text-align:center;margin-top:12px;line-height:1.5;font-weight:500}
+@media(min-width:900px){
+  .pm-portrait-fig{float:right;width:320px;max-width:320px;margin:8px 0 28px 40px !important}
+}
+@media(max-width:899px){
+  .pm-portrait-fig{margin-left:auto !important;margin-right:auto !important;max-width:340px}
+}
