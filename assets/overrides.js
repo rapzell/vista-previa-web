@@ -455,3 +455,5 @@ var pmRaysTries=0;var pmRaysIv=setInterval(function(){
 },1000);
 
 })();
+
+;window.pmGoTab=function(k){setTimeout(function(){var ts=document.querySelectorAll(".pm-tab");for(var i=0;i<ts.length;i++){if(ts[i].textContent.toLowerCase().indexOf(k.toLowerCase())>=0){ts[i].click();break}}},450)};
