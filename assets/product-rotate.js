@@ -106,10 +106,8 @@
         setActive(btns[idx]);
         crossfade(container, img, btns[idx].getAttribute('data-src'), btns[idx].title);
       }
-      /* inicio escalonado por tarjeta para que no roten a la vez */
-      setTimeout(function () {
-        if (!stopped) timer = setInterval(tick, INTERVAL);
-      }, INTERVAL + rowIndex * 1300);
+      /* rotacion automatica desactivada: solo cambio manual por circulos,
+         a peticion del cliente (nada de carruseles ni movimiento automatico) */
     });
     return true;
   }

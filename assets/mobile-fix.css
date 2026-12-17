@@ -149,8 +149,8 @@ p,.pm-glass-text,.pm-lead{text-wrap:pretty}
 .pm-footer-image{display:block;width:100vw;max-width:none;height:auto;object-fit:cover;object-position:center bottom}
 
 .pm-product-image{position:relative;overflow:hidden;border-radius:18px;min-height:260px}
-.pm-product-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;will-change:transform;animation:pmModelFloat 8s ease-in-out infinite}
-.pm-product-image:hover img{animation-play-state:paused;transform:scale(1.03)}
+.pm-product-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;}
+.pm-product-image:hover img{transform:scale(1.03);transition:transform .5s ease}
 
 .pm-aval-main img,.pm-aval-doc img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:rgba(246,241,231,.65)}
 .pm-aval-thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
