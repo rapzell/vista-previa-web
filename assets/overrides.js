@@ -457,3 +457,21 @@ var pmRaysTries=0;var pmRaysIv=setInterval(function(){
 })();
 
 ;window.pmGoTab=function(k){setTimeout(function(){var ts=document.querySelectorAll(".pm-tab");for(var i=0;i<ts.length;i++){if(ts[i].textContent.toLowerCase().indexOf(k.toLowerCase())>=0){ts[i].click();break}}},450)};
+
+/* enlaces a #productos: activar pestaña correcta segun el texto del enlace */
+document.addEventListener('click', function(ev){
+  var a = ev.target && ev.target.closest ? ev.target.closest('a[href="#productos"]') : null;
+  if(!a) return;
+  var txt = (a.textContent || '').trim().toLowerCase().replace(/\s+/g,' ');
+  if(!txt || txt.length < 4) return;
+  setTimeout(function(){
+    var tabs = document.querySelectorAll('.pm-tab');
+    var mejor = null;
+    for(var i = 0; i < tabs.length; i++){
+      var tt = tabs[i].textContent.trim().toLowerCase().replace(/\s+/g,' ');
+      if(txt === tt){ mejor = tabs[i]; break }
+      if(!mejor && (txt.indexOf(tt) >= 0 || tt.indexOf(txt) >= 0)) mejor = tabs[i];
+    }
+    if(mejor) mejor.click();
+  }, 480);
+}, true);
