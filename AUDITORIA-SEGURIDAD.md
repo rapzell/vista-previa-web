@@ -101,7 +101,7 @@ lftp ... mirror --reverse --delete ... ./ /html/
 
 Es decir, escritura en `gh-pages` equivale operativamente a controlar producción.
 
-**Impacto:** si la contraseña es débil/reutilizada/filtrada, el vault público permite ataque offline sin rate limiting real. El resultado es escritura en el repo y despliegue de HTML/JS arbitrario o borrado de contenido. La limitación de intentos del panel es solo cliente/sessionStorage y no mitiga crackeo offline.
+**Impacto:** si la contraseña es débil/reutilizada/filtrada, el vault público permite ataque offline sin rate limiting real. El resultado es escritura en el repo y despliegue de HTML/JS arbitrario o borrado de contenido. No existe limitación servidor-side del panel; cualquier retardo del PBKDF2 ocurre solo en cliente y, en cualquier caso, no mitiga el crackeo offline.
 
 **Corrección P0**
 
