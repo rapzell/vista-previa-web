@@ -198,8 +198,12 @@ function safeUrl(u, opts){
   opts = opts || {};
   u = String(u || '').trim().replace(/[\x00-\x20]+/g, '');
   if (!u) return '';
+  if (opts.image) {
+    if (/^(https?:\/\/|\/|#)/i.test(u)) return u;
+    if (/^data:image\/(png|jpe?g|gif|webp);base64,[a-z0-9+/=]+$/i.test(u)) return u;
+    return '';
+  }
   if (/^(https?:\/\/|mailto:|tel:|\/|#)/i.test(u)) return u;
-  if (opts.image && /^data:image\/(png|jpe?g|gif|webp);base64,[a-z0-9+/=]+$/i.test(u)) return u;
   return '';
 }
 ```
