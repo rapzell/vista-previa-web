@@ -1120,7 +1120,7 @@ a.pm-btn.pm-btn-outline[href="/vista-previa-web/salud"]:hover {
 
 .pm-section-cream { background: #F6F1E7 !important; }
 .pm-section-alt   { background: #E7DCC6 !important; }
-.pm-section-white { background: rgba(241,233,214,.94) !important; }
+.pm-section-white { background: rgba(241,233,214,.8) !important; }
 .pm-section-dark  { background: #1F2A28 !important; color: #F6F1E7 !important; }
 
 .pm-card,
