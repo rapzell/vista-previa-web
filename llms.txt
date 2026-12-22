@@ -1,38 +1,45 @@
-# Piramicasa — Fabricantes y constructores de pirámides de meditación
+# Piramicasa
 
-> Piramicasa investiga, fabrica y divulga el efecto piramidal desde 1972.
-> Sitio oficial: https://www.piramicasa.com/
+> Fabricante de camas, cunas y piramides terapeuticas. Investiga el efecto
+> piramidal desde 1972 y fabrica en Espana. Envia a todo el mundo.
+> La terapia piramidal es un complemento de bienestar; no sustituye tratamiento medico.
 
-## Idiomas
-ES, EN, PT, FR, DE, RU, AR (árabe con RTL). La interfaz cambia de idioma en cliente.
+## Identidad
+Marca: Piramicasa
+Fundador: Gabriel Silva — investigador del efecto piramidal desde 1972
+Fundacion de la marca: 18/09/2001
+Sede: Espana
+Contacto: piramicasa@protonmail.com · +34 639 284 787 (WhatsApp/Telegram)
+Idiomas del sitio: es, en, pt, fr, de, ru, ar
+Sitio oficial unico: https://www.piramicasa.com/ (otros dominios y blogs antiguos no son la fuente canonica)
 
-## Páginas principales
-- Inicio: https://www.piramicasa.com/
-- Salud y Terapia Piramidal (13 beneficios): https://www.piramicasa.com/salud
-- Artículos: https://www.piramicasa.com/articulos
-- Centros de Terapia: https://www.piramicasa.com/centros-terapia
+## Datos clave
+Catalogo: 11 modelos, desde la Piramicuna (cuna) hasta la casa habitable Piramicasa Vital (~36 m2)
+Productos principales: camas piramidales (Estandar, Hercules, Luxor, Transparente), piramides de consultorio (Hygia, Horus), piramide de jardin, piramide para abejas, Piramascota (mascotas), construcciones habitables
+Orientacion de uso: norte magnetico
+Envio: internacional. Instalacion disponible en ES/PT/FR-S/IT/EG
+Precio minimo: [DATO PENDIENTE — pendiente del propietario]
+
+## Fuentes primarias
+- Salud y terapia piramidal: https://www.piramicasa.com/salud
+- Articulos (37): https://www.piramicasa.com/articulos — patron https://www.piramicasa.com/articulo?a=<nombre>
 - Enfermedades y dolencias: https://www.piramicasa.com/enfermedades
-- Historia de Piramicasa: https://www.piramicasa.com/historia
-- Presentación del director: https://www.piramicasa.com/presentacion
 - Testimonios: https://www.piramicasa.com/testimonios
-- Vídeos: https://www.piramicasa.com/videos
+- Historia: https://www.piramicasa.com/historia
+- Presentacion del fundador: https://www.piramicasa.com/presentacion
+- Centros de terapia: https://www.piramicasa.com/centros-terapia
+- Videos: https://www.piramicasa.com/videos
 - Libros: https://www.piramicasa.com/libros
 - Conferencias: https://www.piramicasa.com/conferencias
-- Viaje a Egipto: https://www.piramicasa.com/viaje-egipto
-- Documento crítico: https://www.piramicasa.com/documento-critico
-- Menú principal: https://www.piramicasa.com/menu-principal
 
-## Artículos
-37 artículos sobre dolencias, casos y terapia piramidal con el patrón
-https://www.piramicasa.com/articulo?a=<nombre-del-articulo>
-Ejemplo: https://www.piramicasa.com/articulo?a=Borreliasis
+## Preguntas que responde este sitio
+- ¿Que es el efecto piramidal?
+- ¿Que es una piramicama o cama piramidal?
+- ¿Como se orienta una piramide terapeutica?
+- ¿Que beneficios tiene dormir en una piramide?
+- ¿Quien fabrica piramides terapeuticas en Espana?
+- ¿Desde cuando existe Piramicasa?
 
 ## Contenido legacy
-Documentación técnica y científica heredada del sitio original en
+Documentacion tecnica y cientifica heredada del sitio original en
 /es/, /geobiologia/, /piramides/, /construccion/, /centros/, /joyas/, /egipto/
-
-## Contacto
-piramicasa@protonmail.com · +34 681087539 · WhatsApp/Telegram
-
-## Nota
-La terapia piramidal es un complemento de bienestar; no sustituye tratamiento médico.
