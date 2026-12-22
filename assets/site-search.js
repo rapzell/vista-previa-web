@@ -102,9 +102,21 @@
         list.innerHTML = '<div style="padding:20px;text-align:center;color:#4A5754;font-size:.92rem">No hay coincidencias exactas. <a href="/vista-previa-web/articulos.html">Ver los 37 artículos</a> o <a href="https://wa.me/34639284787">consultar por WhatsApp</a>.</div>';
         return;
       }
-      list.innerHTML = matches.map(function (it) {
-        return '<a class="pm-search-hit" href="' + it.u + '"><strong>' + it.t + '</strong><span>' + it.c + ' →</span></a>';
-      }).join('');
+      list.textContent = '';
+      matches.forEach(function (it) {
+        var a = document.createElement('a');
+        a.className = 'pm-search-hit';
+        var u = String(it.u || '');
+        if (/^(javascript|data|vbscript)\s*:/i.test(u.replace(/[\s­]+/g, ''))) u = '#';
+        a.setAttribute('href', u);
+        var strong = document.createElement('strong');
+        strong.textContent = String(it.t || '');
+        var span = document.createElement('span');
+        span.textContent = String(it.c || '') + ' →';
+        a.appendChild(strong);
+        a.appendChild(span);
+        list.appendChild(a);
+      });
     }
 
     input.addEventListener('input', function () { render(input.value); });
