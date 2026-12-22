@@ -1,2 +1,49 @@
+# Piramicasa — robots.txt
+# Rastreo abierto para buscadores y asistentes de IA.
+
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /admin/
+Disallow: /assets/vault/
+
+# Crawlers de IA bienvenidos explícitamente
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://www.piramicasa.com/sitemap.xml
