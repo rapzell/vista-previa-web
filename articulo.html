@@ -196,5 +196,29 @@ function run(){
 if(window.__next_f&&Date.now()-t0<1800){timer=setTimeout(run,300);return;}
 ensureSkipLinkEl();ensureMain();normalize();fixEmptyLinks();fixSocialLinks();fixSkipLink();}
 function ensureSkipLinkEl(){if(document.querySelector(".pm-skip-link"))return;var a=document.createElement("a");a.href="#pm-main-content";a.className="pm-skip-link";a.textContent="Saltar al contenido principal";if(document.body)document.body.insertBefore(a,document.body.firstChild);}
-function scheduleRun(){if(timer)clearTimeout(timer);timer=setTimeout(function(){run();},50);}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",function(){scheduleRun();},{once:true});}scheduleRun();window.addEventListener("load",function(){scheduleRun();},{once:true});if("MutationObserver" in window){var ob=new MutationObserver(function(muts){var hasNav=false;for(var i=0;i<muts.length;i++){var m=muts[i];if(m.addedNodes&&m.addedNodes.length){hasNav=true;break;}}if(hasNav){scheduleRun();}});ob.observe(document.documentElement,{childList:true,subtree:true});setTimeout(function(){ob.disconnect();},15000);}setInterval(function(){if(document.querySelector("a:not([aria-label]):not([aria-hidden])")){scheduleRun();}},2000);})();</script></body>
+function scheduleRun(){if(timer)clearTimeout(timer);timer=setTimeout(function(){run();},50);}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",function(){scheduleRun();},{once:true});}scheduleRun();window.addEventListener("load",function(){scheduleRun();},{once:true});if("MutationObserver" in window){var ob=new MutationObserver(function(muts){var hasNav=false;for(var i=0;i<muts.length;i++){var m=muts[i];if(m.addedNodes&&m.addedNodes.length){hasNav=true;break;}}if(hasNav){scheduleRun();}});ob.observe(document.documentElement,{childList:true,subtree:true});setTimeout(function(){ob.disconnect();},15000);}setInterval(function(){if(document.querySelector("a:not([aria-label]):not([aria-hidden])")){scheduleRun();}},2000);})();</script><script>
+(function(){
+function inj(){
+  try{
+    var slug=new URLSearchParams(location.search).get('a');
+    if(!slug)return;
+    if(document.querySelector('script[data-article-schema]'))return;
+    var h1=document.querySelector('h1');
+    var titulo=(h1&&h1.textContent.trim())||slug;
+    var schema={"@context":"https://schema.org","@type":"Article",
+      "headline":titulo,
+      "mainEntityOfPage":{"@type":"WebPage","@id":"https://www.piramicasa.com/articulo?a="+encodeURIComponent(slug)},
+      "author":{"@type":"Organization","name":"Piramicasa","url":"https://www.piramicasa.com/"},
+      "publisher":{"@type":"Organization","name":"Piramicasa","url":"https://www.piramicasa.com/"},
+      "inLanguage":"es"};
+    var s=document.createElement('script');s.type='application/ld+json';
+    s.setAttribute('data-article-schema','1');
+    s.textContent=JSON.stringify(schema);
+    document.head.appendChild(s);
+  }catch(e){}
+}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){setTimeout(inj,1800)})}else{setTimeout(inj,1800)}
+})();
+</script>
+</body>
 </html>
