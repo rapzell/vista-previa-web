@@ -198,4 +198,3 @@ img{max-width:100%;height:auto}
 
 .pm-hero{animation:pm-hero-gradient 20s ease infinite;background-size:200% 200%}
 @media (prefers-reduced-motion:reduce){.pm-hero{animation:none}}
-/* pm-zoom-casas: zoom solo fotos Piramicasa Vital */.pm-product-image img[src*="vital_pueblo-piscina-aereo"],.pm-product-image img[src*="vital_pueblo-laberinto-aereo"],.pm-product-image img[src*="vital_pueblo-terrazas-aereo"],.pm-product-image img[src*="vital_pueblo-ciudad-aereo"]{transform:scale(1.5)}.pm-product-image:hover img[src*="vital_pueblo-piscina-aereo"],.pm-product-image:hover img[src*="vital_pueblo-laberinto-aereo"],.pm-product-image:hover img[src*="vital_pueblo-terrazas-aereo"],.pm-product-image:hover img[src*="vital_pueblo-ciudad-aereo"]{transform:scale(1.58)}
