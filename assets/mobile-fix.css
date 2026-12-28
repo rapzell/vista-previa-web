@@ -511,28 +511,7 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 .pm-mobile-bar.pm-scrolled .pm-mbl-langsw button{color:#1F2A28 !important;text-shadow:none !important}
 .pm-mobile-bar.pm-scrolled .pm-mbl-langsw button span{color:#1F2A28 !important}
 
-/* === pm-hero-shine: barrido de luz en titular del hero === */
-.pm-hero h1{position:relative}
-.pm-shine-overlay{position:absolute;inset:0;pointer-events:none;color:transparent;
-  -webkit-background-clip:text;background-clip:text;
-  background-image:linear-gradient(115deg,
-    rgba(255,248,225,0) 44%,
-    rgba(255,244,208,.45) 47.5%,
-    rgba(255,253,242,1) 50%,
-    rgba(255,244,208,.45) 52.5%,
-    rgba(255,248,225,0) 56%);
-  background-size:340% 340%;background-position:160% 160%;
-  filter:drop-shadow(0 0 3px rgba(255,246,214,.9)) drop-shadow(0 0 8px rgba(255,236,180,.45));
-  opacity:0;z-index:2}
-.pm-shine-overlay em{font-style:italic;color:transparent}
-.pm-shine-overlay.pm-shine-go{animation:pmShineSweep 2.4s cubic-bezier(.45,.05,.35,1) .8s 1 both}
-@keyframes pmShineSweep{
-  0%{background-position:160% 160%;opacity:0}
-  6%{opacity:1}
-  94%{opacity:1}
-  100%{background-position:-160% -160%;opacity:0}
-}
-@media (prefers-reduced-motion:reduce){.pm-shine-overlay{display:none}}
+/* (luz del titular retirada a peticion de la clienta: el efecto vive en el logo) */
 
 /* === pm-product-gallery: rejilla estatica de fotos en mas informacion === */
 .pm-product-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
@@ -551,3 +530,5 @@ html[dir="rtl"] .pm-aval-paused{right:auto;left:12px}
 @media(max-width:899px){
   .pm-portrait-fig{margin-left:auto !important;margin-right:auto !important;max-width:340px}
 }
+/* brillo letras doradas Piramicasa — peticion clienta */
+.pm-logo span,.pm-mobile-logo span,.pm-header.pm-scrolled .pm-logo span,.pm-mobile-bar.pm-scrolled .pm-mobile-logo span{color:#B37C22!important;text-shadow:0 0 14px rgba(212,175,55,.45)}
